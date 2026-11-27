@@ -1,0 +1,18 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Hubnoibots" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    </style>
+
+
+    <style name="Theme.Hubnoibots" parent="Base.Theme.Hubnoibots" />
+    <style name="TemaCalendarioHubnoibots"
+        parent="android:style/Theme.Material.NoActionBar">
+
+        <item name="android:colorAccent">@color/laranja_principal</item>
+        <item name="android:textColorPrimary">@color/texto_principal</item>
+        <item name="android:textColorSecondary">@color/texto_principal</item>
+
+    </style>
+</resources>

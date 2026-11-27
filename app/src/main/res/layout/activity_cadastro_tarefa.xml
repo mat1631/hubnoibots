@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/telaCadastroTarefa"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@color/fundo_tela">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/margem_tela">
+
+        <ImageView
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:layout_gravity="center_horizontal"
+            android:contentDescription="@string/descricao_logo"
+            android:scaleType="fitCenter"
+            android:src="@drawable/logo" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:gravity="center"
+            android:text="@string/titulo_novo"
+            android:textColor="@color/laranja_principal"
+            android:textSize="26sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:labelFor="@id/edtTitulo"
+            android:text="@string/rotulo_titulo"
+            android:textColor="@color/texto_secundario"
+            android:textSize="16sp" />
+
+        <EditText
+            android:id="@+id/edtTitulo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="56dp"
+            android:hint="@string/hint_titulo"
+            android:inputType="textCapSentences"
+            android:maxLength="120"
+            android:singleLine="true"
+            android:backgroundTint="@color/laranja_principal"
+            android:textColor="@color/texto_principal"
+            android:textColorHint="@color/borda" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/rotulo_data"
+            android:textColor="@color/texto_secundario"
+            android:textSize="16sp" />
+
+        <Button
+            android:id="@+id/btnData"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="52dp"
+            android:backgroundTint="@color/laranja_secundario"
+            android:textColor="@color/white" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/rotulo_horario"
+            android:textColor="@color/texto_secundario"
+            android:textSize="16sp" />
+
+        <Button
+            android:id="@+id/btnHorario"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="52dp"
+            android:backgroundTint="@color/laranja_secundario"
+            android:textColor="@color/white" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:labelFor="@id/edtDescricao"
+            android:text="@string/rotulo_descricao"
+            android:textColor="@color/texto_secundario"
+            android:textSize="16sp" />
+
+        <EditText
+            android:id="@+id/edtDescricao"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="100dp"
+            android:gravity="top|start"
+            android:hint="@string/hint_descricao"
+            android:inputType="textMultiLine|textCapSentences"
+            android:maxLength="2000"
+            android:backgroundTint="@color/laranja_principal"
+            android:textColor="@color/texto_principal"
+            android:textColorHint="@color/borda" />
+
+        <Button
+            android:id="@+id/btnSalvar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:minHeight="52dp"
+            android:backgroundTint="@color/laranja_principal"
+            android:text="@string/acao_salvar"
+            android:textColor="@color/white" />
+
+        <Button
+            android:id="@+id/btnCancelar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:minHeight="52dp"
+            android:backgroundTint="@color/laranja_secundario"
+            android:text="@string/acao_cancelar"
+            android:textColor="@color/white" />
+
+    </LinearLayout>
+</ScrollView>
